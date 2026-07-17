@@ -1,0 +1,14 @@
+freertos-project\stream_buffer.o: FreeRTOS\stream_buffer.c
+freertos-project\stream_buffer.o: E:\embeded\software\keil-arm\ARM\ARMCC\Bin\..\include\string.h
+freertos-project\stream_buffer.o: ./FreeRTOS/include/FreeRTOS.h
+freertos-project\stream_buffer.o: E:\embeded\software\keil-arm\ARM\ARMCC\Bin\..\include\stddef.h
+freertos-project\stream_buffer.o: E:\embeded\software\keil-arm\ARM\ARMCC\Bin\..\include\stdint.h
+freertos-project\stream_buffer.o: ./FreeRTOS/include/FreeRTOSConfig.h
+freertos-project\stream_buffer.o: ./FreeRTOS/include/projdefs.h
+freertos-project\stream_buffer.o: ./FreeRTOS/include/portable.h
+freertos-project\stream_buffer.o: ./FreeRTOS/include/deprecated_definitions.h
+freertos-project\stream_buffer.o: ./FreeRTOS/include/portmacro.h
+freertos-project\stream_buffer.o: ./FreeRTOS/include/mpu_wrappers.h
+freertos-project\stream_buffer.o: ./FreeRTOS/include/task.h
+freertos-project\stream_buffer.o: ./FreeRTOS/include/list.h
+freertos-project\stream_buffer.o: ./FreeRTOS/include/stream_buffer.h

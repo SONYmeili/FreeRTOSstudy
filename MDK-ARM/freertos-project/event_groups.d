@@ -1,0 +1,15 @@
+freertos-project\event_groups.o: FreeRTOS\event_groups.c
+freertos-project\event_groups.o: E:\embeded\software\keil-arm\ARM\ARMCC\Bin\..\include\stdlib.h
+freertos-project\event_groups.o: ./FreeRTOS/include/FreeRTOS.h
+freertos-project\event_groups.o: E:\embeded\software\keil-arm\ARM\ARMCC\Bin\..\include\stddef.h
+freertos-project\event_groups.o: E:\embeded\software\keil-arm\ARM\ARMCC\Bin\..\include\stdint.h
+freertos-project\event_groups.o: ./FreeRTOS/include/FreeRTOSConfig.h
+freertos-project\event_groups.o: ./FreeRTOS/include/projdefs.h
+freertos-project\event_groups.o: ./FreeRTOS/include/portable.h
+freertos-project\event_groups.o: ./FreeRTOS/include/deprecated_definitions.h
+freertos-project\event_groups.o: ./FreeRTOS/include/portmacro.h
+freertos-project\event_groups.o: ./FreeRTOS/include/mpu_wrappers.h
+freertos-project\event_groups.o: ./FreeRTOS/include/task.h
+freertos-project\event_groups.o: ./FreeRTOS/include/list.h
+freertos-project\event_groups.o: ./FreeRTOS/include/timers.h
+freertos-project\event_groups.o: ./FreeRTOS/include/event_groups.h

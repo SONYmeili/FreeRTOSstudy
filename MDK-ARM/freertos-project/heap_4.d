@@ -1,0 +1,14 @@
+freertos-project\heap_4.o: FreeRTOS\portable\heap_4.c
+freertos-project\heap_4.o: E:\embeded\software\keil-arm\ARM\ARMCC\Bin\..\include\stdlib.h
+freertos-project\heap_4.o: E:\embeded\software\keil-arm\ARM\ARMCC\Bin\..\include\string.h
+freertos-project\heap_4.o: ./FreeRTOS/include/FreeRTOS.h
+freertos-project\heap_4.o: E:\embeded\software\keil-arm\ARM\ARMCC\Bin\..\include\stddef.h
+freertos-project\heap_4.o: E:\embeded\software\keil-arm\ARM\ARMCC\Bin\..\include\stdint.h
+freertos-project\heap_4.o: ./FreeRTOS/include/FreeRTOSConfig.h
+freertos-project\heap_4.o: ./FreeRTOS/include/projdefs.h
+freertos-project\heap_4.o: ./FreeRTOS/include/portable.h
+freertos-project\heap_4.o: ./FreeRTOS/include/deprecated_definitions.h
+freertos-project\heap_4.o: ./FreeRTOS/include/portmacro.h
+freertos-project\heap_4.o: ./FreeRTOS/include/mpu_wrappers.h
+freertos-project\heap_4.o: ./FreeRTOS/include/task.h
+freertos-project\heap_4.o: ./FreeRTOS/include/list.h

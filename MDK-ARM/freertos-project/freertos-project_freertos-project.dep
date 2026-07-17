@@ -1,0 +1,886 @@
+Dependencies for Project 'freertos-project', Target 'freertos-project': (DO NOT MODIFY !)
+CompilerVersion: 5060960::V5.06 update 7 (build 960)::.\ARMCC
+F (startup_stm32f103xe.s)(0x6A5487E9)(--cpu Cortex-M3 -g --apcs=interwork --pd "__MICROLIB SETA 1"-I.\RTE\_freertos-project-IE:\embeded\software\keil-arm\ARM\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include-IE:\embeded\software\keil-arm\ARM\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include--pd "__UVISION_VERSION SETA 538" --pd "_RTE_ SETA 1" --pd "STM32F10X_HD SETA 1" --pd "_RTE_ SETA 1"--list startup_stm32f103xe.lst --xref -o freertos-project\startup_stm32f103xe.o --depend freertos-project\startup_stm32f103xe.d)
+F (../Core/Src/main.c)(0x6A5487E7)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./source/App -I ./source/Com -I ./source/Int -I ./FreeRTOS/include -I ./source/Int/KEY -I ./source/Int/LED -I .\source\MyTask-I.\RTE\_freertos-project-IE:\embeded\software\keil-arm\ARM\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include-IE:\embeded\software\keil-arm\ARM\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="538" -D_RTE_ -DSTM32F10X_HD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xE-o freertos-project\main.o --omf_browse freertos-project\main.crf --depend freertos-project\main.d)
+I (../Core/Inc/main.h)(0x6A548342)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x6A2CD95F)
+I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6A5487E6)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h)(0x6A2CD95F)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h)(0x6A2CD960)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xe.h)(0x6A2CD960)
+I (../Drivers/CMSIS/Include/core_cm3.h)(0x6A2CD951)
+I (E:\embeded\software\keil-arm\ARM\ARMCC\include\stdint.h)(0x65B12E26)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x6A2CD951)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x6A2CD951)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x6A2CD951)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h)(0x6A2CD960)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x6A2CD95F)
+I (E:\embeded\software\keil-arm\ARM\ARMCC\include\stddef.h)(0x65B12E28)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim_ex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x6A2CD95F)
+I (../Core/Inc/usart.h)(0x6A545B24)
+I (../Core/Inc/gpio.h)(0x6A545B23)
+I (./source/App/App_Main.h)(0x6A545DF7)
+F (../Core/Src/gpio.c)(0x6A548341)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./source/App -I ./source/Com -I ./source/Int -I ./FreeRTOS/include -I ./source/Int/KEY -I ./source/Int/LED -I .\source\MyTask-I.\RTE\_freertos-project-IE:\embeded\software\keil-arm\ARM\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include-IE:\embeded\software\keil-arm\ARM\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="538" -D_RTE_ -DSTM32F10X_HD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xE-o freertos-project\gpio.o --omf_browse freertos-project\gpio.crf --depend freertos-project\gpio.d)
+I (../Core/Inc/gpio.h)(0x6A545B23)
+I (../Core/Inc/main.h)(0x6A548342)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x6A2CD95F)
+I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6A5487E6)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h)(0x6A2CD95F)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h)(0x6A2CD960)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xe.h)(0x6A2CD960)
+I (../Drivers/CMSIS/Include/core_cm3.h)(0x6A2CD951)
+I (E:\embeded\software\keil-arm\ARM\ARMCC\include\stdint.h)(0x65B12E26)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x6A2CD951)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x6A2CD951)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x6A2CD951)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h)(0x6A2CD960)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x6A2CD95F)
+I (E:\embeded\software\keil-arm\ARM\ARMCC\include\stddef.h)(0x65B12E28)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim_ex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x6A2CD95F)
+F (../Core/Src/usart.c)(0x6A588E5D)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./source/App -I ./source/Com -I ./source/Int -I ./FreeRTOS/include -I ./source/Int/KEY -I ./source/Int/LED -I .\source\MyTask-I.\RTE\_freertos-project-IE:\embeded\software\keil-arm\ARM\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include-IE:\embeded\software\keil-arm\ARM\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="538" -D_RTE_ -DSTM32F10X_HD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xE-o freertos-project\usart.o --omf_browse freertos-project\usart.crf --depend freertos-project\usart.d)
+I (../Core/Inc/usart.h)(0x6A545B24)
+I (../Core/Inc/main.h)(0x6A548342)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x6A2CD95F)
+I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6A5487E6)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h)(0x6A2CD95F)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h)(0x6A2CD960)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xe.h)(0x6A2CD960)
+I (../Drivers/CMSIS/Include/core_cm3.h)(0x6A2CD951)
+I (E:\embeded\software\keil-arm\ARM\ARMCC\include\stdint.h)(0x65B12E26)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x6A2CD951)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x6A2CD951)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x6A2CD951)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h)(0x6A2CD960)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x6A2CD95F)
+I (E:\embeded\software\keil-arm\ARM\ARMCC\include\stddef.h)(0x65B12E28)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim_ex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x6A2CD95F)
+I (E:\embeded\software\keil-arm\ARM\ARMCC\include\stdio.h)(0x6A506CBE)
+F (../Core/Src/stm32f1xx_it.c)(0x6A5487E6)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./source/App -I ./source/Com -I ./source/Int -I ./FreeRTOS/include -I ./source/Int/KEY -I ./source/Int/LED -I .\source\MyTask-I.\RTE\_freertos-project-IE:\embeded\software\keil-arm\ARM\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include-IE:\embeded\software\keil-arm\ARM\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="538" -D_RTE_ -DSTM32F10X_HD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xE-o freertos-project\stm32f1xx_it.o --omf_browse freertos-project\stm32f1xx_it.crf --depend freertos-project\stm32f1xx_it.d)
+I (../Core/Inc/main.h)(0x6A548342)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x6A2CD95F)
+I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6A5487E6)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h)(0x6A2CD95F)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h)(0x6A2CD960)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xe.h)(0x6A2CD960)
+I (../Drivers/CMSIS/Include/core_cm3.h)(0x6A2CD951)
+I (E:\embeded\software\keil-arm\ARM\ARMCC\include\stdint.h)(0x65B12E26)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x6A2CD951)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x6A2CD951)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x6A2CD951)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h)(0x6A2CD960)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x6A2CD95F)
+I (E:\embeded\software\keil-arm\ARM\ARMCC\include\stddef.h)(0x65B12E28)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim_ex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x6A2CD95F)
+I (../Core/Inc/stm32f1xx_it.h)(0x6A5487E6)
+F (../Core/Src/stm32f1xx_hal_msp.c)(0x6A545B24)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./source/App -I ./source/Com -I ./source/Int -I ./FreeRTOS/include -I ./source/Int/KEY -I ./source/Int/LED -I .\source\MyTask-I.\RTE\_freertos-project-IE:\embeded\software\keil-arm\ARM\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include-IE:\embeded\software\keil-arm\ARM\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="538" -D_RTE_ -DSTM32F10X_HD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xE-o freertos-project\stm32f1xx_hal_msp.o --omf_browse freertos-project\stm32f1xx_hal_msp.crf --depend freertos-project\stm32f1xx_hal_msp.d)
+I (../Core/Inc/main.h)(0x6A548342)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x6A2CD95F)
+I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6A5487E6)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h)(0x6A2CD95F)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h)(0x6A2CD960)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xe.h)(0x6A2CD960)
+I (../Drivers/CMSIS/Include/core_cm3.h)(0x6A2CD951)
+I (E:\embeded\software\keil-arm\ARM\ARMCC\include\stdint.h)(0x65B12E26)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x6A2CD951)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x6A2CD951)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x6A2CD951)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h)(0x6A2CD960)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x6A2CD95F)
+I (E:\embeded\software\keil-arm\ARM\ARMCC\include\stddef.h)(0x65B12E28)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim_ex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x6A2CD95F)
+F (../Core/Src/stm32f1xx_hal_timebase_tim.c)(0x6A5487E6)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./source/App -I ./source/Com -I ./source/Int -I ./FreeRTOS/include -I ./source/Int/KEY -I ./source/Int/LED -I .\source\MyTask-I.\RTE\_freertos-project-IE:\embeded\software\keil-arm\ARM\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include-IE:\embeded\software\keil-arm\ARM\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="538" -D_RTE_ -DSTM32F10X_HD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xE-o freertos-project\stm32f1xx_hal_timebase_tim.o --omf_browse freertos-project\stm32f1xx_hal_timebase_tim.crf --depend freertos-project\stm32f1xx_hal_timebase_tim.d)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x6A2CD95F)
+I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6A5487E6)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h)(0x6A2CD95F)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h)(0x6A2CD960)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xe.h)(0x6A2CD960)
+I (../Drivers/CMSIS/Include/core_cm3.h)(0x6A2CD951)
+I (E:\embeded\software\keil-arm\ARM\ARMCC\include\stdint.h)(0x65B12E26)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x6A2CD951)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x6A2CD951)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x6A2CD951)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h)(0x6A2CD960)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x6A2CD95F)
+I (E:\embeded\software\keil-arm\ARM\ARMCC\include\stddef.h)(0x65B12E28)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim_ex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x6A2CD95F)
+F (../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio_ex.c)(0x6A2CD95F)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./source/App -I ./source/Com -I ./source/Int -I ./FreeRTOS/include -I ./source/Int/KEY -I ./source/Int/LED -I .\source\MyTask-I.\RTE\_freertos-project-IE:\embeded\software\keil-arm\ARM\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include-IE:\embeded\software\keil-arm\ARM\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="538" -D_RTE_ -DSTM32F10X_HD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xE-o freertos-project\stm32f1xx_hal_gpio_ex.o --omf_browse freertos-project\stm32f1xx_hal_gpio_ex.crf --depend freertos-project\stm32f1xx_hal_gpio_ex.d)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x6A2CD95F)
+I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6A5487E6)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h)(0x6A2CD95F)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h)(0x6A2CD960)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xe.h)(0x6A2CD960)
+I (../Drivers/CMSIS/Include/core_cm3.h)(0x6A2CD951)
+I (E:\embeded\software\keil-arm\ARM\ARMCC\include\stdint.h)(0x65B12E26)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x6A2CD951)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x6A2CD951)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x6A2CD951)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h)(0x6A2CD960)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x6A2CD95F)
+I (E:\embeded\software\keil-arm\ARM\ARMCC\include\stddef.h)(0x65B12E28)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim_ex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x6A2CD95F)
+F (../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim.c)(0x6A2CD95F)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./source/App -I ./source/Com -I ./source/Int -I ./FreeRTOS/include -I ./source/Int/KEY -I ./source/Int/LED -I .\source\MyTask-I.\RTE\_freertos-project-IE:\embeded\software\keil-arm\ARM\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include-IE:\embeded\software\keil-arm\ARM\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="538" -D_RTE_ -DSTM32F10X_HD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xE-o freertos-project\stm32f1xx_hal_tim.o --omf_browse freertos-project\stm32f1xx_hal_tim.crf --depend freertos-project\stm32f1xx_hal_tim.d)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x6A2CD95F)
+I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6A5487E6)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h)(0x6A2CD95F)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h)(0x6A2CD960)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xe.h)(0x6A2CD960)
+I (../Drivers/CMSIS/Include/core_cm3.h)(0x6A2CD951)
+I (E:\embeded\software\keil-arm\ARM\ARMCC\include\stdint.h)(0x65B12E26)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x6A2CD951)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x6A2CD951)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x6A2CD951)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h)(0x6A2CD960)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x6A2CD95F)
+I (E:\embeded\software\keil-arm\ARM\ARMCC\include\stddef.h)(0x65B12E28)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim_ex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x6A2CD95F)
+F (../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim_ex.c)(0x6A2CD95F)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./source/App -I ./source/Com -I ./source/Int -I ./FreeRTOS/include -I ./source/Int/KEY -I ./source/Int/LED -I .\source\MyTask-I.\RTE\_freertos-project-IE:\embeded\software\keil-arm\ARM\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include-IE:\embeded\software\keil-arm\ARM\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="538" -D_RTE_ -DSTM32F10X_HD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xE-o freertos-project\stm32f1xx_hal_tim_ex.o --omf_browse freertos-project\stm32f1xx_hal_tim_ex.crf --depend freertos-project\stm32f1xx_hal_tim_ex.d)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x6A2CD95F)
+I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6A5487E6)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h)(0x6A2CD95F)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h)(0x6A2CD960)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xe.h)(0x6A2CD960)
+I (../Drivers/CMSIS/Include/core_cm3.h)(0x6A2CD951)
+I (E:\embeded\software\keil-arm\ARM\ARMCC\include\stdint.h)(0x65B12E26)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x6A2CD951)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x6A2CD951)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x6A2CD951)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h)(0x6A2CD960)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x6A2CD95F)
+I (E:\embeded\software\keil-arm\ARM\ARMCC\include\stddef.h)(0x65B12E28)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim_ex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x6A2CD95F)
+F (../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_uart.c)(0x6A2CD95F)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./source/App -I ./source/Com -I ./source/Int -I ./FreeRTOS/include -I ./source/Int/KEY -I ./source/Int/LED -I .\source\MyTask-I.\RTE\_freertos-project-IE:\embeded\software\keil-arm\ARM\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include-IE:\embeded\software\keil-arm\ARM\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="538" -D_RTE_ -DSTM32F10X_HD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xE-o freertos-project\stm32f1xx_hal_uart.o --omf_browse freertos-project\stm32f1xx_hal_uart.crf --depend freertos-project\stm32f1xx_hal_uart.d)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x6A2CD95F)
+I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6A5487E6)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h)(0x6A2CD95F)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h)(0x6A2CD960)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xe.h)(0x6A2CD960)
+I (../Drivers/CMSIS/Include/core_cm3.h)(0x6A2CD951)
+I (E:\embeded\software\keil-arm\ARM\ARMCC\include\stdint.h)(0x65B12E26)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x6A2CD951)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x6A2CD951)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x6A2CD951)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h)(0x6A2CD960)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x6A2CD95F)
+I (E:\embeded\software\keil-arm\ARM\ARMCC\include\stddef.h)(0x65B12E28)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim_ex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x6A2CD95F)
+F (../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.c)(0x6A2CD95F)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./source/App -I ./source/Com -I ./source/Int -I ./FreeRTOS/include -I ./source/Int/KEY -I ./source/Int/LED -I .\source\MyTask-I.\RTE\_freertos-project-IE:\embeded\software\keil-arm\ARM\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include-IE:\embeded\software\keil-arm\ARM\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="538" -D_RTE_ -DSTM32F10X_HD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xE-o freertos-project\stm32f1xx_hal.o --omf_browse freertos-project\stm32f1xx_hal.crf --depend freertos-project\stm32f1xx_hal.d)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x6A2CD95F)
+I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6A5487E6)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h)(0x6A2CD95F)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h)(0x6A2CD960)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xe.h)(0x6A2CD960)
+I (../Drivers/CMSIS/Include/core_cm3.h)(0x6A2CD951)
+I (E:\embeded\software\keil-arm\ARM\ARMCC\include\stdint.h)(0x65B12E26)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x6A2CD951)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x6A2CD951)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x6A2CD951)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h)(0x6A2CD960)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x6A2CD95F)
+I (E:\embeded\software\keil-arm\ARM\ARMCC\include\stddef.h)(0x65B12E28)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim_ex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x6A2CD95F)
+F (../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.c)(0x6A2CD95F)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./source/App -I ./source/Com -I ./source/Int -I ./FreeRTOS/include -I ./source/Int/KEY -I ./source/Int/LED -I .\source\MyTask-I.\RTE\_freertos-project-IE:\embeded\software\keil-arm\ARM\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include-IE:\embeded\software\keil-arm\ARM\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="538" -D_RTE_ -DSTM32F10X_HD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xE-o freertos-project\stm32f1xx_hal_rcc.o --omf_browse freertos-project\stm32f1xx_hal_rcc.crf --depend freertos-project\stm32f1xx_hal_rcc.d)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x6A2CD95F)
+I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6A5487E6)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h)(0x6A2CD95F)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h)(0x6A2CD960)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xe.h)(0x6A2CD960)
+I (../Drivers/CMSIS/Include/core_cm3.h)(0x6A2CD951)
+I (E:\embeded\software\keil-arm\ARM\ARMCC\include\stdint.h)(0x65B12E26)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x6A2CD951)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x6A2CD951)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x6A2CD951)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h)(0x6A2CD960)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x6A2CD95F)
+I (E:\embeded\software\keil-arm\ARM\ARMCC\include\stddef.h)(0x65B12E28)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim_ex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x6A2CD95F)
+F (../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc_ex.c)(0x6A2CD95F)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./source/App -I ./source/Com -I ./source/Int -I ./FreeRTOS/include -I ./source/Int/KEY -I ./source/Int/LED -I .\source\MyTask-I.\RTE\_freertos-project-IE:\embeded\software\keil-arm\ARM\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include-IE:\embeded\software\keil-arm\ARM\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="538" -D_RTE_ -DSTM32F10X_HD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xE-o freertos-project\stm32f1xx_hal_rcc_ex.o --omf_browse freertos-project\stm32f1xx_hal_rcc_ex.crf --depend freertos-project\stm32f1xx_hal_rcc_ex.d)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x6A2CD95F)
+I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6A5487E6)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h)(0x6A2CD95F)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h)(0x6A2CD960)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xe.h)(0x6A2CD960)
+I (../Drivers/CMSIS/Include/core_cm3.h)(0x6A2CD951)
+I (E:\embeded\software\keil-arm\ARM\ARMCC\include\stdint.h)(0x65B12E26)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x6A2CD951)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x6A2CD951)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x6A2CD951)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h)(0x6A2CD960)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x6A2CD95F)
+I (E:\embeded\software\keil-arm\ARM\ARMCC\include\stddef.h)(0x65B12E28)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim_ex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x6A2CD95F)
+F (../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio.c)(0x6A2CD95F)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./source/App -I ./source/Com -I ./source/Int -I ./FreeRTOS/include -I ./source/Int/KEY -I ./source/Int/LED -I .\source\MyTask-I.\RTE\_freertos-project-IE:\embeded\software\keil-arm\ARM\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include-IE:\embeded\software\keil-arm\ARM\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="538" -D_RTE_ -DSTM32F10X_HD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xE-o freertos-project\stm32f1xx_hal_gpio.o --omf_browse freertos-project\stm32f1xx_hal_gpio.crf --depend freertos-project\stm32f1xx_hal_gpio.d)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x6A2CD95F)
+I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6A5487E6)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h)(0x6A2CD95F)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h)(0x6A2CD960)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xe.h)(0x6A2CD960)
+I (../Drivers/CMSIS/Include/core_cm3.h)(0x6A2CD951)
+I (E:\embeded\software\keil-arm\ARM\ARMCC\include\stdint.h)(0x65B12E26)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x6A2CD951)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x6A2CD951)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x6A2CD951)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h)(0x6A2CD960)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x6A2CD95F)
+I (E:\embeded\software\keil-arm\ARM\ARMCC\include\stddef.h)(0x65B12E28)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim_ex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x6A2CD95F)
+F (../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_dma.c)(0x6A2CD95F)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./source/App -I ./source/Com -I ./source/Int -I ./FreeRTOS/include -I ./source/Int/KEY -I ./source/Int/LED -I .\source\MyTask-I.\RTE\_freertos-project-IE:\embeded\software\keil-arm\ARM\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include-IE:\embeded\software\keil-arm\ARM\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="538" -D_RTE_ -DSTM32F10X_HD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xE-o freertos-project\stm32f1xx_hal_dma.o --omf_browse freertos-project\stm32f1xx_hal_dma.crf --depend freertos-project\stm32f1xx_hal_dma.d)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x6A2CD95F)
+I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6A5487E6)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h)(0x6A2CD95F)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h)(0x6A2CD960)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xe.h)(0x6A2CD960)
+I (../Drivers/CMSIS/Include/core_cm3.h)(0x6A2CD951)
+I (E:\embeded\software\keil-arm\ARM\ARMCC\include\stdint.h)(0x65B12E26)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x6A2CD951)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x6A2CD951)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x6A2CD951)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h)(0x6A2CD960)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x6A2CD95F)
+I (E:\embeded\software\keil-arm\ARM\ARMCC\include\stddef.h)(0x65B12E28)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim_ex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x6A2CD95F)
+F (../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.c)(0x6A2CD95F)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./source/App -I ./source/Com -I ./source/Int -I ./FreeRTOS/include -I ./source/Int/KEY -I ./source/Int/LED -I .\source\MyTask-I.\RTE\_freertos-project-IE:\embeded\software\keil-arm\ARM\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include-IE:\embeded\software\keil-arm\ARM\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="538" -D_RTE_ -DSTM32F10X_HD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xE-o freertos-project\stm32f1xx_hal_cortex.o --omf_browse freertos-project\stm32f1xx_hal_cortex.crf --depend freertos-project\stm32f1xx_hal_cortex.d)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x6A2CD95F)
+I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6A5487E6)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h)(0x6A2CD95F)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h)(0x6A2CD960)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xe.h)(0x6A2CD960)
+I (../Drivers/CMSIS/Include/core_cm3.h)(0x6A2CD951)
+I (E:\embeded\software\keil-arm\ARM\ARMCC\include\stdint.h)(0x65B12E26)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x6A2CD951)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x6A2CD951)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x6A2CD951)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h)(0x6A2CD960)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x6A2CD95F)
+I (E:\embeded\software\keil-arm\ARM\ARMCC\include\stddef.h)(0x65B12E28)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim_ex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x6A2CD95F)
+F (../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_pwr.c)(0x6A2CD95F)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./source/App -I ./source/Com -I ./source/Int -I ./FreeRTOS/include -I ./source/Int/KEY -I ./source/Int/LED -I .\source\MyTask-I.\RTE\_freertos-project-IE:\embeded\software\keil-arm\ARM\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include-IE:\embeded\software\keil-arm\ARM\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="538" -D_RTE_ -DSTM32F10X_HD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xE-o freertos-project\stm32f1xx_hal_pwr.o --omf_browse freertos-project\stm32f1xx_hal_pwr.crf --depend freertos-project\stm32f1xx_hal_pwr.d)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x6A2CD95F)
+I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6A5487E6)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h)(0x6A2CD95F)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h)(0x6A2CD960)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xe.h)(0x6A2CD960)
+I (../Drivers/CMSIS/Include/core_cm3.h)(0x6A2CD951)
+I (E:\embeded\software\keil-arm\ARM\ARMCC\include\stdint.h)(0x65B12E26)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x6A2CD951)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x6A2CD951)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x6A2CD951)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h)(0x6A2CD960)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x6A2CD95F)
+I (E:\embeded\software\keil-arm\ARM\ARMCC\include\stddef.h)(0x65B12E28)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim_ex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x6A2CD95F)
+F (../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_flash.c)(0x6A2CD95F)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./source/App -I ./source/Com -I ./source/Int -I ./FreeRTOS/include -I ./source/Int/KEY -I ./source/Int/LED -I .\source\MyTask-I.\RTE\_freertos-project-IE:\embeded\software\keil-arm\ARM\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include-IE:\embeded\software\keil-arm\ARM\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="538" -D_RTE_ -DSTM32F10X_HD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xE-o freertos-project\stm32f1xx_hal_flash.o --omf_browse freertos-project\stm32f1xx_hal_flash.crf --depend freertos-project\stm32f1xx_hal_flash.d)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x6A2CD95F)
+I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6A5487E6)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h)(0x6A2CD95F)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h)(0x6A2CD960)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xe.h)(0x6A2CD960)
+I (../Drivers/CMSIS/Include/core_cm3.h)(0x6A2CD951)
+I (E:\embeded\software\keil-arm\ARM\ARMCC\include\stdint.h)(0x65B12E26)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x6A2CD951)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x6A2CD951)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x6A2CD951)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h)(0x6A2CD960)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x6A2CD95F)
+I (E:\embeded\software\keil-arm\ARM\ARMCC\include\stddef.h)(0x65B12E28)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim_ex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x6A2CD95F)
+F (../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_flash_ex.c)(0x6A2CD95F)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./source/App -I ./source/Com -I ./source/Int -I ./FreeRTOS/include -I ./source/Int/KEY -I ./source/Int/LED -I .\source\MyTask-I.\RTE\_freertos-project-IE:\embeded\software\keil-arm\ARM\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include-IE:\embeded\software\keil-arm\ARM\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="538" -D_RTE_ -DSTM32F10X_HD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xE-o freertos-project\stm32f1xx_hal_flash_ex.o --omf_browse freertos-project\stm32f1xx_hal_flash_ex.crf --depend freertos-project\stm32f1xx_hal_flash_ex.d)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x6A2CD95F)
+I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6A5487E6)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h)(0x6A2CD95F)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h)(0x6A2CD960)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xe.h)(0x6A2CD960)
+I (../Drivers/CMSIS/Include/core_cm3.h)(0x6A2CD951)
+I (E:\embeded\software\keil-arm\ARM\ARMCC\include\stdint.h)(0x65B12E26)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x6A2CD951)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x6A2CD951)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x6A2CD951)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h)(0x6A2CD960)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x6A2CD95F)
+I (E:\embeded\software\keil-arm\ARM\ARMCC\include\stddef.h)(0x65B12E28)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim_ex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x6A2CD95F)
+F (../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_exti.c)(0x6A2CD95F)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./source/App -I ./source/Com -I ./source/Int -I ./FreeRTOS/include -I ./source/Int/KEY -I ./source/Int/LED -I .\source\MyTask-I.\RTE\_freertos-project-IE:\embeded\software\keil-arm\ARM\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include-IE:\embeded\software\keil-arm\ARM\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="538" -D_RTE_ -DSTM32F10X_HD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xE-o freertos-project\stm32f1xx_hal_exti.o --omf_browse freertos-project\stm32f1xx_hal_exti.crf --depend freertos-project\stm32f1xx_hal_exti.d)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x6A2CD95F)
+I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6A5487E6)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h)(0x6A2CD95F)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h)(0x6A2CD960)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xe.h)(0x6A2CD960)
+I (../Drivers/CMSIS/Include/core_cm3.h)(0x6A2CD951)
+I (E:\embeded\software\keil-arm\ARM\ARMCC\include\stdint.h)(0x65B12E26)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x6A2CD951)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x6A2CD951)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x6A2CD951)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h)(0x6A2CD960)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x6A2CD95F)
+I (E:\embeded\software\keil-arm\ARM\ARMCC\include\stddef.h)(0x65B12E28)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim_ex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x6A2CD95F)
+F (../Core/Src/system_stm32f1xx.c)(0x6A2CD960)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./source/App -I ./source/Com -I ./source/Int -I ./FreeRTOS/include -I ./source/Int/KEY -I ./source/Int/LED -I .\source\MyTask-I.\RTE\_freertos-project-IE:\embeded\software\keil-arm\ARM\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include-IE:\embeded\software\keil-arm\ARM\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="538" -D_RTE_ -DSTM32F10X_HD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xE-o freertos-project\system_stm32f1xx.o --omf_browse freertos-project\system_stm32f1xx.crf --depend freertos-project\system_stm32f1xx.d)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h)(0x6A2CD960)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xe.h)(0x6A2CD960)
+I (../Drivers/CMSIS/Include/core_cm3.h)(0x6A2CD951)
+I (E:\embeded\software\keil-arm\ARM\ARMCC\include\stdint.h)(0x65B12E26)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x6A2CD951)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x6A2CD951)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x6A2CD951)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h)(0x6A2CD960)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x6A2CD95F)
+I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6A5487E6)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x6A2CD95F)
+I (E:\embeded\software\keil-arm\ARM\ARMCC\include\stddef.h)(0x65B12E28)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim_ex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x6A2CD95F)
+F (.\source\App\App_Main.c)(0x6A548895)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./source/App -I ./source/Com -I ./source/Int -I ./FreeRTOS/include -I ./source/Int/KEY -I ./source/Int/LED -I .\source\MyTask-I.\RTE\_freertos-project-IE:\embeded\software\keil-arm\ARM\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include-IE:\embeded\software\keil-arm\ARM\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="538" -D_RTE_ -DSTM32F10X_HD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xE-o freertos-project\app_main.o --omf_browse freertos-project\app_main.crf --depend freertos-project\app_main.d)
+I (source\App\App_Main.h)(0x6A545DF7)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x6A2CD95F)
+I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6A5487E6)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h)(0x6A2CD95F)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h)(0x6A2CD960)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xe.h)(0x6A2CD960)
+I (../Drivers/CMSIS/Include/core_cm3.h)(0x6A2CD951)
+I (E:\embeded\software\keil-arm\ARM\ARMCC\include\stdint.h)(0x65B12E26)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x6A2CD951)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x6A2CD951)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x6A2CD951)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h)(0x6A2CD960)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x6A2CD95F)
+I (E:\embeded\software\keil-arm\ARM\ARMCC\include\stddef.h)(0x65B12E28)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim_ex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x6A2CD95F)
+I (E:\embeded\software\keil-arm\ARM\ARMCC\include\stdio.h)(0x6A506CBE)
+I (./source/Int/KEY/Int_KEY.h)(0x68E5C5A3)
+I (../Core/Inc/gpio.h)(0x6A545B23)
+I (../Core/Inc/main.h)(0x6A548342)
+I (./source/Int/LED/Int_LED.h)(0x6730CCD2)
+I (.\source\MyTask\MyTask.h)(0x6A5899AF)
+I (./FreeRTOS/include/FreeRTOS.h)(0x66962B64)
+I (./FreeRTOS/include/FreeRTOSConfig.h)(0x6A58452F)
+I (./FreeRTOS/include/projdefs.h)(0x66962B64)
+I (./FreeRTOS/include/portable.h)(0x66962B64)
+I (./FreeRTOS/include/deprecated_definitions.h)(0x66962B64)
+I (./FreeRTOS/include/portmacro.h)(0x66962B64)
+I (./FreeRTOS/include/mpu_wrappers.h)(0x66962B64)
+I (./FreeRTOS/include/task.h)(0x66962B64)
+I (./FreeRTOS/include/list.h)(0x66962B64)
+I (./FreeRTOS/include/queue.h)(0x66962B64)
+F (.\source\App\App_Main.h)(0x6A545DF7)()
+F (.\source\Int\KEY\Int_KEY.c)(0x68E68D92)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./source/App -I ./source/Com -I ./source/Int -I ./FreeRTOS/include -I ./source/Int/KEY -I ./source/Int/LED -I .\source\MyTask-I.\RTE\_freertos-project-IE:\embeded\software\keil-arm\ARM\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include-IE:\embeded\software\keil-arm\ARM\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="538" -D_RTE_ -DSTM32F10X_HD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xE-o freertos-project\int_key.o --omf_browse freertos-project\int_key.crf --depend freertos-project\int_key.d)
+I (source\Int\KEY\Int_KEY.h)(0x68E5C5A3)
+I (../Core/Inc/gpio.h)(0x6A545B23)
+I (../Core/Inc/main.h)(0x6A548342)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x6A2CD95F)
+I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6A5487E6)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h)(0x6A2CD95F)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h)(0x6A2CD960)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xe.h)(0x6A2CD960)
+I (../Drivers/CMSIS/Include/core_cm3.h)(0x6A2CD951)
+I (E:\embeded\software\keil-arm\ARM\ARMCC\include\stdint.h)(0x65B12E26)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x6A2CD951)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x6A2CD951)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x6A2CD951)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h)(0x6A2CD960)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x6A2CD95F)
+I (E:\embeded\software\keil-arm\ARM\ARMCC\include\stddef.h)(0x65B12E28)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim_ex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x6A2CD95F)
+F (.\source\Int\KEY\Int_KEY.h)(0x68E5C5A3)()
+F (.\source\Int\LED\Int_LED.c)(0x6729C568)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./source/App -I ./source/Com -I ./source/Int -I ./FreeRTOS/include -I ./source/Int/KEY -I ./source/Int/LED -I .\source\MyTask-I.\RTE\_freertos-project-IE:\embeded\software\keil-arm\ARM\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include-IE:\embeded\software\keil-arm\ARM\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="538" -D_RTE_ -DSTM32F10X_HD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xE-o freertos-project\int_led.o --omf_browse freertos-project\int_led.crf --depend freertos-project\int_led.d)
+I (source\Int\LED\Int_LED.h)(0x6730CCD2)
+I (../Core/Inc/gpio.h)(0x6A545B23)
+I (../Core/Inc/main.h)(0x6A548342)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x6A2CD95F)
+I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6A5487E6)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h)(0x6A2CD95F)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h)(0x6A2CD960)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xe.h)(0x6A2CD960)
+I (../Drivers/CMSIS/Include/core_cm3.h)(0x6A2CD951)
+I (E:\embeded\software\keil-arm\ARM\ARMCC\include\stdint.h)(0x65B12E26)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x6A2CD951)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x6A2CD951)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x6A2CD951)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h)(0x6A2CD960)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x6A2CD95F)
+I (E:\embeded\software\keil-arm\ARM\ARMCC\include\stddef.h)(0x65B12E28)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim_ex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x6A2CD95F)
+F (.\source\Int\LED\Int_LED.h)(0x6730CCD2)()
+F (.\FreeRTOS\croutine.c)(0x66962B64)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./source/App -I ./source/Com -I ./source/Int -I ./FreeRTOS/include -I ./source/Int/KEY -I ./source/Int/LED -I .\source\MyTask-I.\RTE\_freertos-project-IE:\embeded\software\keil-arm\ARM\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include-IE:\embeded\software\keil-arm\ARM\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="538" -D_RTE_ -DSTM32F10X_HD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xE-o freertos-project\croutine.o --omf_browse freertos-project\croutine.crf --depend freertos-project\croutine.d)
+I (./FreeRTOS/include/FreeRTOS.h)(0x66962B64)
+I (E:\embeded\software\keil-arm\ARM\ARMCC\include\stddef.h)(0x65B12E28)
+I (E:\embeded\software\keil-arm\ARM\ARMCC\include\stdint.h)(0x65B12E26)
+I (./FreeRTOS/include/FreeRTOSConfig.h)(0x6A58452F)
+I (./FreeRTOS/include/projdefs.h)(0x66962B64)
+I (./FreeRTOS/include/portable.h)(0x66962B64)
+I (./FreeRTOS/include/deprecated_definitions.h)(0x66962B64)
+I (./FreeRTOS/include/portmacro.h)(0x66962B64)
+I (./FreeRTOS/include/mpu_wrappers.h)(0x66962B64)
+I (./FreeRTOS/include/task.h)(0x66962B64)
+I (./FreeRTOS/include/list.h)(0x66962B64)
+I (./FreeRTOS/include/croutine.h)(0x66962B64)
+F (.\FreeRTOS\event_groups.c)(0x66962B64)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./source/App -I ./source/Com -I ./source/Int -I ./FreeRTOS/include -I ./source/Int/KEY -I ./source/Int/LED -I .\source\MyTask-I.\RTE\_freertos-project-IE:\embeded\software\keil-arm\ARM\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include-IE:\embeded\software\keil-arm\ARM\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="538" -D_RTE_ -DSTM32F10X_HD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xE-o freertos-project\event_groups.o --omf_browse freertos-project\event_groups.crf --depend freertos-project\event_groups.d)
+I (E:\embeded\software\keil-arm\ARM\ARMCC\include\stdlib.h)(0x65B12E22)
+I (./FreeRTOS/include/FreeRTOS.h)(0x66962B64)
+I (E:\embeded\software\keil-arm\ARM\ARMCC\include\stddef.h)(0x65B12E28)
+I (E:\embeded\software\keil-arm\ARM\ARMCC\include\stdint.h)(0x65B12E26)
+I (./FreeRTOS/include/FreeRTOSConfig.h)(0x6A58452F)
+I (./FreeRTOS/include/projdefs.h)(0x66962B64)
+I (./FreeRTOS/include/portable.h)(0x66962B64)
+I (./FreeRTOS/include/deprecated_definitions.h)(0x66962B64)
+I (./FreeRTOS/include/portmacro.h)(0x66962B64)
+I (./FreeRTOS/include/mpu_wrappers.h)(0x66962B64)
+I (./FreeRTOS/include/task.h)(0x66962B64)
+I (./FreeRTOS/include/list.h)(0x66962B64)
+I (./FreeRTOS/include/timers.h)(0x66962B64)
+I (./FreeRTOS/include/event_groups.h)(0x66962B64)
+F (.\FreeRTOS\list.c)(0x66962B64)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./source/App -I ./source/Com -I ./source/Int -I ./FreeRTOS/include -I ./source/Int/KEY -I ./source/Int/LED -I .\source\MyTask-I.\RTE\_freertos-project-IE:\embeded\software\keil-arm\ARM\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include-IE:\embeded\software\keil-arm\ARM\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="538" -D_RTE_ -DSTM32F10X_HD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xE-o freertos-project\list.o --omf_browse freertos-project\list.crf --depend freertos-project\list.d)
+I (E:\embeded\software\keil-arm\ARM\ARMCC\include\stdlib.h)(0x65B12E22)
+I (./FreeRTOS/include/FreeRTOS.h)(0x66962B64)
+I (E:\embeded\software\keil-arm\ARM\ARMCC\include\stddef.h)(0x65B12E28)
+I (E:\embeded\software\keil-arm\ARM\ARMCC\include\stdint.h)(0x65B12E26)
+I (./FreeRTOS/include/FreeRTOSConfig.h)(0x6A58452F)
+I (./FreeRTOS/include/projdefs.h)(0x66962B64)
+I (./FreeRTOS/include/portable.h)(0x66962B64)
+I (./FreeRTOS/include/deprecated_definitions.h)(0x66962B64)
+I (./FreeRTOS/include/portmacro.h)(0x66962B64)
+I (./FreeRTOS/include/mpu_wrappers.h)(0x66962B64)
+I (./FreeRTOS/include/list.h)(0x66962B64)
+F (.\FreeRTOS\queue.c)(0x66962B64)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./source/App -I ./source/Com -I ./source/Int -I ./FreeRTOS/include -I ./source/Int/KEY -I ./source/Int/LED -I .\source\MyTask-I.\RTE\_freertos-project-IE:\embeded\software\keil-arm\ARM\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include-IE:\embeded\software\keil-arm\ARM\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="538" -D_RTE_ -DSTM32F10X_HD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xE-o freertos-project\queue.o --omf_browse freertos-project\queue.crf --depend freertos-project\queue.d)
+I (E:\embeded\software\keil-arm\ARM\ARMCC\include\stdlib.h)(0x65B12E22)
+I (E:\embeded\software\keil-arm\ARM\ARMCC\include\string.h)(0x65B12E1C)
+I (./FreeRTOS/include/FreeRTOS.h)(0x66962B64)
+I (E:\embeded\software\keil-arm\ARM\ARMCC\include\stddef.h)(0x65B12E28)
+I (E:\embeded\software\keil-arm\ARM\ARMCC\include\stdint.h)(0x65B12E26)
+I (./FreeRTOS/include/FreeRTOSConfig.h)(0x6A58452F)
+I (./FreeRTOS/include/projdefs.h)(0x66962B64)
+I (./FreeRTOS/include/portable.h)(0x66962B64)
+I (./FreeRTOS/include/deprecated_definitions.h)(0x66962B64)
+I (./FreeRTOS/include/portmacro.h)(0x66962B64)
+I (./FreeRTOS/include/mpu_wrappers.h)(0x66962B64)
+I (./FreeRTOS/include/task.h)(0x66962B64)
+I (./FreeRTOS/include/list.h)(0x66962B64)
+I (./FreeRTOS/include/queue.h)(0x66962B64)
+F (.\FreeRTOS\stream_buffer.c)(0x66962B64)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./source/App -I ./source/Com -I ./source/Int -I ./FreeRTOS/include -I ./source/Int/KEY -I ./source/Int/LED -I .\source\MyTask-I.\RTE\_freertos-project-IE:\embeded\software\keil-arm\ARM\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include-IE:\embeded\software\keil-arm\ARM\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="538" -D_RTE_ -DSTM32F10X_HD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xE-o freertos-project\stream_buffer.o --omf_browse freertos-project\stream_buffer.crf --depend freertos-project\stream_buffer.d)
+I (E:\embeded\software\keil-arm\ARM\ARMCC\include\string.h)(0x65B12E1C)
+I (./FreeRTOS/include/FreeRTOS.h)(0x66962B64)
+I (E:\embeded\software\keil-arm\ARM\ARMCC\include\stddef.h)(0x65B12E28)
+I (E:\embeded\software\keil-arm\ARM\ARMCC\include\stdint.h)(0x65B12E26)
+I (./FreeRTOS/include/FreeRTOSConfig.h)(0x6A58452F)
+I (./FreeRTOS/include/projdefs.h)(0x66962B64)
+I (./FreeRTOS/include/portable.h)(0x66962B64)
+I (./FreeRTOS/include/deprecated_definitions.h)(0x66962B64)
+I (./FreeRTOS/include/portmacro.h)(0x66962B64)
+I (./FreeRTOS/include/mpu_wrappers.h)(0x66962B64)
+I (./FreeRTOS/include/task.h)(0x66962B64)
+I (./FreeRTOS/include/list.h)(0x66962B64)
+I (./FreeRTOS/include/stream_buffer.h)(0x66962B64)
+F (.\FreeRTOS\tasks.c)(0x66962B64)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./source/App -I ./source/Com -I ./source/Int -I ./FreeRTOS/include -I ./source/Int/KEY -I ./source/Int/LED -I .\source\MyTask-I.\RTE\_freertos-project-IE:\embeded\software\keil-arm\ARM\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include-IE:\embeded\software\keil-arm\ARM\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="538" -D_RTE_ -DSTM32F10X_HD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xE-o freertos-project\tasks.o --omf_browse freertos-project\tasks.crf --depend freertos-project\tasks.d)
+I (E:\embeded\software\keil-arm\ARM\ARMCC\include\stdlib.h)(0x65B12E22)
+I (E:\embeded\software\keil-arm\ARM\ARMCC\include\string.h)(0x65B12E1C)
+I (./FreeRTOS/include/FreeRTOS.h)(0x66962B64)
+I (E:\embeded\software\keil-arm\ARM\ARMCC\include\stddef.h)(0x65B12E28)
+I (E:\embeded\software\keil-arm\ARM\ARMCC\include\stdint.h)(0x65B12E26)
+I (./FreeRTOS/include/FreeRTOSConfig.h)(0x6A58452F)
+I (./FreeRTOS/include/projdefs.h)(0x66962B64)
+I (./FreeRTOS/include/portable.h)(0x66962B64)
+I (./FreeRTOS/include/deprecated_definitions.h)(0x66962B64)
+I (./FreeRTOS/include/portmacro.h)(0x66962B64)
+I (./FreeRTOS/include/mpu_wrappers.h)(0x66962B64)
+I (./FreeRTOS/include/task.h)(0x66962B64)
+I (./FreeRTOS/include/list.h)(0x66962B64)
+I (./FreeRTOS/include/timers.h)(0x66962B64)
+I (./FreeRTOS/include/stack_macros.h)(0x66962B64)
+I (E:\embeded\software\keil-arm\ARM\ARMCC\include\stdio.h)(0x6A506CBE)
+F (.\FreeRTOS\timers.c)(0x66962B64)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./source/App -I ./source/Com -I ./source/Int -I ./FreeRTOS/include -I ./source/Int/KEY -I ./source/Int/LED -I .\source\MyTask-I.\RTE\_freertos-project-IE:\embeded\software\keil-arm\ARM\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include-IE:\embeded\software\keil-arm\ARM\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="538" -D_RTE_ -DSTM32F10X_HD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xE-o freertos-project\timers.o --omf_browse freertos-project\timers.crf --depend freertos-project\timers.d)
+I (E:\embeded\software\keil-arm\ARM\ARMCC\include\stdlib.h)(0x65B12E22)
+I (./FreeRTOS/include/FreeRTOS.h)(0x66962B64)
+I (E:\embeded\software\keil-arm\ARM\ARMCC\include\stddef.h)(0x65B12E28)
+I (E:\embeded\software\keil-arm\ARM\ARMCC\include\stdint.h)(0x65B12E26)
+I (./FreeRTOS/include/FreeRTOSConfig.h)(0x6A58452F)
+I (./FreeRTOS/include/projdefs.h)(0x66962B64)
+I (./FreeRTOS/include/portable.h)(0x66962B64)
+I (./FreeRTOS/include/deprecated_definitions.h)(0x66962B64)
+I (./FreeRTOS/include/portmacro.h)(0x66962B64)
+I (./FreeRTOS/include/mpu_wrappers.h)(0x66962B64)
+I (./FreeRTOS/include/task.h)(0x66962B64)
+I (./FreeRTOS/include/list.h)(0x66962B64)
+I (./FreeRTOS/include/queue.h)(0x66962B64)
+I (./FreeRTOS/include/timers.h)(0x66962B64)
+F (.\FreeRTOS\portable\heap_4.c)(0x66962B64)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./source/App -I ./source/Com -I ./source/Int -I ./FreeRTOS/include -I ./source/Int/KEY -I ./source/Int/LED -I .\source\MyTask-I.\RTE\_freertos-project-IE:\embeded\software\keil-arm\ARM\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include-IE:\embeded\software\keil-arm\ARM\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="538" -D_RTE_ -DSTM32F10X_HD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xE-o freertos-project\heap_4.o --omf_browse freertos-project\heap_4.crf --depend freertos-project\heap_4.d)
+I (E:\embeded\software\keil-arm\ARM\ARMCC\include\stdlib.h)(0x65B12E22)
+I (E:\embeded\software\keil-arm\ARM\ARMCC\include\string.h)(0x65B12E1C)
+I (./FreeRTOS/include/FreeRTOS.h)(0x66962B64)
+I (E:\embeded\software\keil-arm\ARM\ARMCC\include\stddef.h)(0x65B12E28)
+I (E:\embeded\software\keil-arm\ARM\ARMCC\include\stdint.h)(0x65B12E26)
+I (./FreeRTOS/include/FreeRTOSConfig.h)(0x6A58452F)
+I (./FreeRTOS/include/projdefs.h)(0x66962B64)
+I (./FreeRTOS/include/portable.h)(0x66962B64)
+I (./FreeRTOS/include/deprecated_definitions.h)(0x66962B64)
+I (./FreeRTOS/include/portmacro.h)(0x66962B64)
+I (./FreeRTOS/include/mpu_wrappers.h)(0x66962B64)
+I (./FreeRTOS/include/task.h)(0x66962B64)
+I (./FreeRTOS/include/list.h)(0x66962B64)
+F (.\FreeRTOS\portable\port.c)(0x66962B64)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./source/App -I ./source/Com -I ./source/Int -I ./FreeRTOS/include -I ./source/Int/KEY -I ./source/Int/LED -I .\source\MyTask-I.\RTE\_freertos-project-IE:\embeded\software\keil-arm\ARM\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include-IE:\embeded\software\keil-arm\ARM\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="538" -D_RTE_ -DSTM32F10X_HD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xE-o freertos-project\port.o --omf_browse freertos-project\port.crf --depend freertos-project\port.d)
+I (./FreeRTOS/include/FreeRTOS.h)(0x66962B64)
+I (E:\embeded\software\keil-arm\ARM\ARMCC\include\stddef.h)(0x65B12E28)
+I (E:\embeded\software\keil-arm\ARM\ARMCC\include\stdint.h)(0x65B12E26)
+I (./FreeRTOS/include/FreeRTOSConfig.h)(0x6A58452F)
+I (./FreeRTOS/include/projdefs.h)(0x66962B64)
+I (./FreeRTOS/include/portable.h)(0x66962B64)
+I (./FreeRTOS/include/deprecated_definitions.h)(0x66962B64)
+I (./FreeRTOS/include/portmacro.h)(0x66962B64)
+I (./FreeRTOS/include/mpu_wrappers.h)(0x66962B64)
+I (./FreeRTOS/include/task.h)(0x66962B64)
+I (./FreeRTOS/include/list.h)(0x66962B64)
+F (.\FreeRTOS\include\FreeRTOSConfig.h)(0x6A58452F)()
+F (.\source\MyTask\MyTask.c)(0x6A589D28)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./source/App -I ./source/Com -I ./source/Int -I ./FreeRTOS/include -I ./source/Int/KEY -I ./source/Int/LED -I .\source\MyTask-I.\RTE\_freertos-project-IE:\embeded\software\keil-arm\ARM\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include-IE:\embeded\software\keil-arm\ARM\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="538" -D_RTE_ -DSTM32F10X_HD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xE-o freertos-project\mytask.o --omf_browse freertos-project\mytask.crf --depend freertos-project\mytask.d)
+I (source\MyTask\MyTask.h)(0x6A5899AF)
+I (E:\embeded\software\keil-arm\ARM\ARMCC\include\stdint.h)(0x65B12E26)
+I (./FreeRTOS/include/FreeRTOS.h)(0x66962B64)
+I (E:\embeded\software\keil-arm\ARM\ARMCC\include\stddef.h)(0x65B12E28)
+I (./FreeRTOS/include/FreeRTOSConfig.h)(0x6A58452F)
+I (./FreeRTOS/include/projdefs.h)(0x66962B64)
+I (./FreeRTOS/include/portable.h)(0x66962B64)
+I (./FreeRTOS/include/deprecated_definitions.h)(0x66962B64)
+I (./FreeRTOS/include/portmacro.h)(0x66962B64)
+I (./FreeRTOS/include/mpu_wrappers.h)(0x66962B64)
+I (./FreeRTOS/include/task.h)(0x66962B64)
+I (./FreeRTOS/include/list.h)(0x66962B64)
+I (./FreeRTOS/include/queue.h)(0x66962B64)
+I (./source/Int/LED/Int_LED.h)(0x6730CCD2)
+I (../Core/Inc/gpio.h)(0x6A545B23)
+I (../Core/Inc/main.h)(0x6A548342)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x6A2CD95F)
+I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6A5487E6)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h)(0x6A2CD95F)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h)(0x6A2CD960)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xe.h)(0x6A2CD960)
+I (../Drivers/CMSIS/Include/core_cm3.h)(0x6A2CD951)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x6A2CD951)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x6A2CD951)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x6A2CD951)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h)(0x6A2CD960)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim_ex.h)(0x6A2CD95F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x6A2CD95F)
+I (./source/Int/KEY/Int_KEY.h)(0x68E5C5A3)
+I (E:\embeded\software\keil-arm\ARM\ARMCC\include\stdio.h)(0x6A506CBE)
+F (.\source\MyTask\MyTask.h)(0x6A5899AF)()
